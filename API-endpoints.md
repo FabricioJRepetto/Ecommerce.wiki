@@ -1,4 +1,4 @@
-## Products API endpoints
+## Products
 - */product/ GET:
 
 Get a list of all products on the database.
@@ -36,3 +36,5 @@ Delete one product. Find by id. Images stored on Cloudinary are deleted too.
 - */product/deleteall DELETE: 
 
 Delete all products on database. Images stored on Cloudinary linked to these products are deleted too.
+
+## Cart
