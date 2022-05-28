@@ -57,11 +57,11 @@ Delete all products on database. Images stored on Cloudinary linked to these pro
 
 Gets user's cart. The ID needed is stored on the request when the user sign in. `req.user.id`
 
-- */cart/:ID PUT: 
+- */cart/:id PUT: 
 
 Adds a product to user's cart. ID delivered by params.
 
-- */cart/:ID DELETE: 
+- */cart/:id DELETE: 
 
 Removes the product from the users cart. ID delivered by params.
 
