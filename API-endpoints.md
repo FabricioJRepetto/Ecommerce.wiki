@@ -37,4 +37,28 @@ Delete one product. Find by id. Images stored on Cloudinary are deleted too.
 
 Delete all products on database. Images stored on Cloudinary linked to these products are deleted too.
 
+***
+
 ## Cart
+
+- */cart/ GET:
+
+Get users cart. The ID needed is stored on the request when the user sign in. `req.user.id`
+
+- */cart/ PUT: 
+
+Add a product to the users cart. Request example: `{product: id}`
+
+- */cart/ DELETE: 
+
+Removes the product from the users cart. Request example: `{product: id}`
+
+- */cart/empty DELETE:
+
+Empty user's cart. Utility for checkout. User ID needed: `req.user.id`
+
+- */cart/delete DELETE - 
+
+Delete cart from database (testing utility). Request example: `{product: id}`
+
+
