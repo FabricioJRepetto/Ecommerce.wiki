@@ -15,7 +15,7 @@ WIP
 
 ***
 
-## Product
+## Products
 - */product/ GET:
 
 Get a list of all products on the database.
