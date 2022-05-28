@@ -60,11 +60,11 @@ Delete all products on database. Images stored on Cloudinary linked to these pro
 
 - */cart/ GET:
 
-Get users cart. The ID needed is stored on the request when the user sign in. `req.user.id`
+Gets user's cart. The ID needed is stored on the request when the user sign in. `req.user.id`
 
 - */cart/ PUT: 
 
-Add a product to the users cart. Request example: `{ "product": { "productId": "ID", "quantity": 1 } }`
+Adds a product to user's cart. Request example: `{ "product": { "productId": "ID", "quantity": 1 } }`
 
 - */cart/ DELETE: 
 
