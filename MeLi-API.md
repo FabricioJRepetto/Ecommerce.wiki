@@ -1,0 +1,3 @@
+## Search query
+
+## Product details
