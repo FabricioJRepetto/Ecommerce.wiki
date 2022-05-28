@@ -1,0 +1,38 @@
+## Products API endpoints
+- */product/ GET:
+
+Get a list of all products on the database.
+
+- */product/:id GET:
+
+Find a product by id.
+
+- */product/ POST:
+
+Create a product. Example body request:
+
+`{
+	"name": "Fertron 64",
+	"price": 99,
+	"description": "Fertron 64",
+	"attributes": ["audio stereo", "CD ROM", "memory card"],
+	"main_features": ["usb", "br reader", "etc"]
+}`
+- */product/:id PUT:
+
+Update a product. Find by id.
+
+Para probarlo el POST/PUT en Insomnia usar "Multipart" en lugar de JSON.
+Enviar el objeto bajo en nombre "data" y la imagen bajo el nombre "image" con el tipo "file".
+No olvidar pasar la id como parametro.
+Si cambiamos la imagen también enviar con el nombre "new_img" cualquier texto.
+
+![ejemplo insomnia](https://res.cloudinary.com/dsyjj0sch/image/upload/v1653717344/insomnia_v2_f5tvaf.jpg)
+
+- */product/:id DELETE:
+
+Delete one product. Find by id. Images stored on Cloudinary are deleted too.
+
+- */product/deleteall DELETE: 
+
+Delete all products on database. Images stored on Cloudinary linked to these products are deleted too.
