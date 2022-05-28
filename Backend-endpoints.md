@@ -89,8 +89,8 @@ Gets user's whishlist. Returns an Array with products ID. The ID needed is store
 
 - */whishlist/ PUT:
 
-Adds a product to user's whishlist. Request example: `{ "product": "62919dd932f55bee8ca6d8f9" }`
+Adds a product to user's whishlist. Request example: `{ "product": "ID" }`
 
 - */whishlist/ DELETE:
 
-Removes a product from user's whishlist. Request example: `{ "product": "62919dd932f55bee8ca6d8f9" }`
+Removes a product from user's whishlist. Request example: `{ "product": "ID" }`
