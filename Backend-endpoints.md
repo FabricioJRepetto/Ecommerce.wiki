@@ -64,7 +64,7 @@ Get users cart. The ID needed is stored on the request when the user sign in. `r
 
 - */cart/ PUT: 
 
-Add a product to the users cart. Request example: `{ "product": { "productId": "62919dd932f55bee8ca6d8f9" } }`
+Add a product to the users cart. Request example: `{ "product": { "productId": "ID" } }`
 
 - */cart/ DELETE: 
 
@@ -78,3 +78,18 @@ Empty user's cart. Utility for checkout. User ID needed: `req.user.id`
 
 Delete cart from database (testing utility). Request example: `{ product: id }`
 
+***
+
+## Whishlist
+
+- */whishlist/ GET:
+
+Gets user's whishlist. Returns an Array with products ID. The ID needed is stored on the request when the user sign in. `req.user.id`
+
+- */whishlist/ PUT:
+
+Adds a product to user's whishlist. Request example: `{ "product": "62919dd932f55bee8ca6d8f9" }`
+
+- */whishlist/ DELETE:
+
+Removes a product from user's whishlist. Request example: `{ "product": "62919dd932f55bee8ca6d8f9" }`
