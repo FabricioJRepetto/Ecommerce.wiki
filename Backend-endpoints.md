@@ -82,10 +82,10 @@ Delete cart from database (testing utility). User ID needed: `req.user.id`
 
 Gets user's whishlist. Returns an Array with products ID. The ID needed is stored on the request when the user sign in. `req.user.id`
 
-- */whishlist/ PUT:
+- */whishlist/:id PUT:
 
-Adds a product to user's whishlist. Request example: `{ "product": "ID" }`
+Adds a product to user's whishlist. ID delivered by params.
 
-- */whishlist/ DELETE:
+- */whishlist/:id DELETE:
 
-Removes a product from user's whishlist. Request example: `{ "product": "ID" }`
+Removes a product from user's whishlist. ID delivered by params.
