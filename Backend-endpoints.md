@@ -28,13 +28,8 @@ Find a product by id.
 
 Create a product. The image is atached by the form. Example body request:
 
-> `{
-> 	"name": "Fertron 64",
-> 	"price": 99,
-> 	"description": "Fertron 64",
-> 	"attributes": ["audio stereo", "CD ROM", "memory card"],
-> 	"main_features": ["usb", "br reader", "etc"]
-> }`
+> { "name": "Fertron 64", "price": 99, "description": "Fertron 64", "attributes": ["audio stereo", "CD ROM", "memory card"], "main_features": ["usb", "br reader", "etc"] }
+
 - */product/:id PUT:
 
 Update a product. Find by id.
