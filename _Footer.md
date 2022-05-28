@@ -1,1 +1,1 @@
-[Trello](https://trello.com/b/SjXbtJjd/proyecto-grupal)
+[Trello](https://trello.com/b/SjXbtJjd/proyecto-grupal) · [Discord](https://discord.gg/kcV2XxkB2A)
