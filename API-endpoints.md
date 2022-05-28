@@ -78,5 +78,3 @@ Empty user's cart. Utility for checkout. User ID needed: `req.user.id`
 
 Delete cart from database (testing utility). Request example: `{ product: id }`
 
-***
-
