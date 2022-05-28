@@ -1,4 +1,4 @@
-## Products
+## Product
 - */product/ GET:
 
 Get a list of all products on the database.
@@ -59,6 +59,21 @@ Empty user's cart. Utility for checkout. User ID needed: `req.user.id`
 
 - */cart/delete DELETE - 
 
-Delete cart from database (testing utility). Request example: `{product: id}`
+Delete cart from database (testing utility). Request example: `{ product: id }`
 
+***
 
+### User
+
+- */user/signin POST:
+
+Logs in with an existing user and password. Request example: `{ "email": "user@mail.com", "password": "1234" }`
+
+- */user/signup POST:
+
+Create a new user. Request example: `{ "email": "user@mail.com", "password": "1234" }`
+
+- */user/profile GET:
+WIP
+- */user/logout GET:
+WIP
