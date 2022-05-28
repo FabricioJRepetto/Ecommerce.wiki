@@ -39,8 +39,8 @@ Create a product. Example body request:
 
 Update a product. Find by id.
 
-Para probarlo el POST/PUT en Insomnia usar "Multipart" en lugar de JSON.
-Enviar el objeto bajo en nombre "data" y la imagen bajo el nombre "image" con el tipo "file".
+Para probar el POST/PUT en Insomnia usar "Multipart" como tipo de Body.
+Enviar el objeto con propiedades bajo en nombre "data" y la imagen bajo el nombre "image" con el tipo "file".
 No olvidar pasar la id como parametro.
 Si cambiamos la imagen también enviar con el nombre "new_img" cualquier texto.
 
