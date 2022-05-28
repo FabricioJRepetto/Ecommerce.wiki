@@ -1,3 +1,20 @@
+### User
+
+- */user/signin POST:
+
+Logs in with an existing user and password. Request example: `{ "email": "user@mail.com", "password": "1234" }`
+
+- */user/signup POST:
+
+Create a new user. Request example: `{ "email": "user@mail.com", "password": "1234" }`
+
+- */user/profile GET:
+WIP
+- */user/logout GET:
+WIP
+
+***
+
 ## Product
 - */product/ GET:
 
@@ -63,17 +80,3 @@ Delete cart from database (testing utility). Request example: `{ product: id }`
 
 ***
 
-### User
-
-- */user/signin POST:
-
-Logs in with an existing user and password. Request example: `{ "email": "user@mail.com", "password": "1234" }`
-
-- */user/signup POST:
-
-Create a new user. Request example: `{ "email": "user@mail.com", "password": "1234" }`
-
-- */user/profile GET:
-WIP
-- */user/logout GET:
-WIP
