@@ -64,7 +64,7 @@ Get users cart. The ID needed is stored on the request when the user sign in. `r
 
 - */cart/ PUT: 
 
-Add a product to the users cart. Request example: `{ "product": { "productId": "ID" } }`
+Add a product to the users cart. Request example: `{ "product": { "productId": "ID", "quantity": 1 } }`
 
 - */cart/ DELETE: 
 
@@ -76,7 +76,8 @@ Empty user's cart. Utility for checkout. User ID needed: `req.user.id`
 
 - */cart/delete DELETE - 
 
-Delete cart from database (testing utility). Request example: `{ product: id }`
+Delete cart from database (testing utility). User ID needed: `req.user.id`
+
 
 ***
 
