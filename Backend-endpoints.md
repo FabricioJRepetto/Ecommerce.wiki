@@ -64,7 +64,7 @@ Get users cart. The ID needed is stored on the request when the user sign in. `r
 
 - */cart/ PUT: 
 
-Add a product to the users cart. Request example: `{product: id}`
+Add a product to the users cart. Request example: `{ "product": { "productId": "62919dd932f55bee8ca6d8f9" } }`
 
 - */cart/ DELETE: 
 
