@@ -24,13 +24,13 @@ Get a list of all products on the database.
 
 Find a product by id.
 
-- */product/ POST:
+- *api/product/ POST:
 
 Create a product. The image is atached by the form. Example body request:
 
 > { "name": "Fertron 64", "price": 99, "description": "Fertron 64", "attributes": ["audio stereo", "CD ROM", "memory card"], "main_features": ["usb", "br reader", "etc"], "available_quantity": 99 }
 
-- */product/:id PUT:
+- *api/product/:id PUT:
 
 Update a product. Find by id.
 
@@ -41,11 +41,11 @@ Si cambiamos la imagen también enviar con el nombre "new_img" cualquier texto.
 
 ![ejemplo insomnia](https://res.cloudinary.com/dsyjj0sch/image/upload/v1653717344/insomnia_v2_f5tvaf.jpg)
 
-- */product/:id DELETE:
+- *api/product/:id DELETE:
 
-Delete one product. Find by id. Images stored on Cloudinary are deleted too.
+Delete one product. Find by id. Images stored on media database are deleted too.
 
-- */product/deleteall DELETE: 
+- *api/product/deleteall DELETE: 
 
 Delete all products on database. Images stored on Cloudinary linked to these products are deleted too.
 
@@ -69,9 +69,9 @@ Removes the product from the users cart. ID delivered by params.
 
 Empty user's cart. Utility for checkout. User ID needed: `req.user.id`
 
-- */cart/delete DELETE - 
+- */api/cart/delete DELETE - 
 
-Delete cart from database (testing utility). User ID needed: `req.user.id`
+ADMIN ONLY. TESTING. Delete cart from database. User ID needed: `req.user.id`
 
 
 ***
@@ -89,3 +89,24 @@ Adds a product to user's whishlist. ID delivered by params.
 - */whishlist/:id DELETE:
 
 Removes a product from user's whishlist. ID delivered by params.
+
+***
+
+## Orders
+
+- */order/ GET:
+
+Gets all user's orders. The ID needed is stored on the request when the user sign in. `req.user.id`
+
+- */api/order/all GET:
+
+ADMIN ONLY. Gets all user's orders.
+
+- */order/ POST:
+
+
+- */api/order/ DELETE:
+
+ADMIN ONLY. TESTING. Deletes all orders from the database.
+
+
