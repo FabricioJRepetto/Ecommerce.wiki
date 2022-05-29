@@ -104,6 +104,16 @@ ADMIN ONLY. Gets all user's orders.
 
 - */order/ POST:
 
+Creates a new order entry. Arguments needed:
+1. The user id on request (session active): `req.user.id`
+2. An string indicating the status of the order: `req.body.status`
+3. An Array with an Object per product on the list: `req.body.products`
+>  `[{
+>         product_name: String,
+>         product_id: String,
+>         price: Number,
+>         quantity: Number
+>     }]`
 
 - */api/order/ DELETE:
 
