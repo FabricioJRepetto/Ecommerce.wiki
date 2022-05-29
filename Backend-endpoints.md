@@ -24,13 +24,13 @@ Get a list of all products on the database.
 
 Find a product by id.
 
-- *api/product/ POST:
+- */api/product/ POST:
 
 Create a product. The image is atached by the form. Example body request:
 
 > { "name": "Fertron 64", "price": 99, "description": "Fertron 64", "attributes": ["audio stereo", "CD ROM", "memory card"], "main_features": ["usb", "br reader", "etc"], "available_quantity": 99 }
 
-- *api/product/:id PUT:
+- */api/product/:id PUT:
 
 Update a product. Find by id.
 
@@ -41,11 +41,11 @@ Si cambiamos la imagen también enviar con el nombre "new_img" cualquier texto.
 
 ![ejemplo insomnia](https://res.cloudinary.com/dsyjj0sch/image/upload/v1653717344/insomnia_v2_f5tvaf.jpg)
 
-- *api/product/:id DELETE:
+- */api/product/:id DELETE:
 
 Delete one product. Find by id. Images stored on media database are deleted too.
 
-- *api/product/deleteall DELETE: 
+- */api/product/deleteall DELETE: 
 
 Delete all products on database. Images stored on Cloudinary linked to these products are deleted too.
 
