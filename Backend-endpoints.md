@@ -115,8 +115,8 @@ Creates a new order entry. Arguments needed:
 >         quantity: Number
 >     }]`
 
-- */api/order/ DELETE:
+- */api/order/:id DELETE:
 
-ADMIN ONLY. TESTING. Deletes all orders from the database.
+ADMIN ONLY. TESTING. Deletes orders by user ID (via params). If ID is not given, deletes ALL orders from the database.
 
-
+***
