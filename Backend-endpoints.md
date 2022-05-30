@@ -1,5 +1,7 @@
 ## User
 
+Authorization: token "TOKEN"
+
 - */user/signin POST:
 
 Logs in with an existing user and password. Request example: `{ "email": "user@mail.com", "password": "1234" }`
@@ -9,8 +11,6 @@ Logs in with an existing user and password. Request example: `{ "email": "user@m
 Create a new user. Request example: `{ "email": "user@mail.com", "password": "1234" }`
 
 - */user/profile GET:
-WIP
-- */user/logout GET:
 WIP
 
 ***
