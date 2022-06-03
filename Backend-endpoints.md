@@ -120,3 +120,9 @@ Creates a new order entry. Arguments needed:
 ADMIN ONLY. TESTING. Deletes orders by user ID (via params). If ID is not given, deletes ALL orders from the database.
 
 ***
+
+## Checkout
+
+- */checkout/ POST:
+
+Realiza el pago. Recibe datos por body: `{id: 'paymentMethod.id', amount: 99, desription: 'PURCHASE DESCRIPTION'}`
